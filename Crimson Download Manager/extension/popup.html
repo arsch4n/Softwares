@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="ext.css"></head>
+<body>
+  <div class="hd"><img src="icons/icon32.png" alt=""><b>Crimson Download Manager</b></div>
+  <div id="status" class="status">Checking...</div>
+  <div id="pair" class="pair" hidden>
+    <div class="hint">Approve the request in the Crimson app. It should show this code:</div>
+    <div id="code" class="code"></div>
+  </div>
+  <div class="row"><label class="sw"><input type="checkbox" id="enabled"> Send browser downloads to Crimson</label></div>
+  <div class="row"><button id="connect" class="btn primary" hidden>Connect to app</button>
+    <button id="disconnect" class="btn" hidden>Disconnect</button>
+    <button id="opts" class="btn">Options</button></div>
+  <script src="common.js"></script><script src="popup.js"></script>
+</body></html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Crimson - options</title><link rel="stylesheet" href="ext.css"></head>
+<body class="opts">
+  <div class="hd"><img src="icons/icon32.png" alt=""><b>Crimson Download Manager - options</b></div>
+  <div class="row"><label class="sw"><input type="checkbox" id="enabled"> Send browser downloads to Crimson</label></div>
+  <div class="row"><label>Ignore files smaller than <input type="number" id="minSize" min="0" style="width:70px"> MB (0 = capture everything)</label></div>
+  <div class="row"><label>Which files?
+    <select id="typeMode"><option value="all">Every download</option><option value="only">Only these file types</option></select></label></div>
+  <div class="row"><label>File types<br><textarea id="types" rows="3" spellcheck="false"></textarea></label></div>
+  <div class="row"><label>Never capture from these sites (one per line)<br><textarea id="hosts" rows="4" spellcheck="false" placeholder="example.com"></textarea></label></div>
+  <div class="row"><button id="save" class="btn primary">Save</button> <span id="saved" class="hint"></span></div>
+  <p class="hint">Downloads from blob:, data: and file: addresses, and anything the Crimson app is not running for, are left to the browser. Right-click any link and choose "Download with Crimson" to send a single file.</p>
+  <script src="common.js"></script><script src="options.js"></script>
+</body></html>

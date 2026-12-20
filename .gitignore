@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Build output
+dist/
+build/
+*.app/
+*.dmg
+!Crimson Download Manager/Crimson-Download-Manager-1.2.3.dmg
+*.dmg.sparseimage
+
+# Tests and temporary artifacts
+tests/screenshots/
+.pytest_cache/
+*.cdmpart
+engine.log
+
+# Editors
+.idea/
+.vscode/
+*.swp

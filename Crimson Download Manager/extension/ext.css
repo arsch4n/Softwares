@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; --a: #c8102e; }
+body { font: 13px/1.45 -apple-system, system-ui, sans-serif; margin: 0; padding: 12px; width: 300px; }
+body.opts { width: auto; max-width: 560px; margin: 24px auto; }
+.hd { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 14px; }
+.hd img { width: 22px; height: 22px; border-radius: 5px; }
+.status { padding: 8px 10px; border-radius: 8px; background: rgba(128,128,128,.14); margin-bottom: 10px; }
+.status.ok { background: rgba(30,160,90,.18); } .status.bad { background: rgba(200,50,50,.16); } .status.warn { background: rgba(220,160,40,.2); }
+.row { margin: 10px 0; } .hint { color: gray; font-size: 12px; }
+.code { font: 700 28px ui-monospace, Menlo, monospace; letter-spacing: .25em; text-align: center; padding: 8px; background: rgba(128,128,128,.16); border-radius: 8px; margin-top: 6px; }
+.pair { margin-bottom: 10px; }
+.btn { height: 28px; padding: 0 12px; border-radius: 7px; border: 1px solid rgba(128,128,128,.4); background: transparent; color: inherit; }
+.btn.primary { background: var(--a); border-color: var(--a); color: #fff; font-weight: 600; }
+textarea, input[type=number], select { font: inherit; border: 1px solid rgba(128,128,128,.4); border-radius: 6px; background: transparent; color: inherit; padding: 4px 6px; }
+textarea { width: 100%; box-sizing: border-box; }
