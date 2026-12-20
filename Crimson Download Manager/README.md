@@ -65,3 +65,8 @@ python3 -m unittest tests.test_engine
 node tests/extension_logic_test.js
 python3 tests/ui_test.py
 ```
+
+## License
+
+Released under the [MIT License](LICENSE).
+
