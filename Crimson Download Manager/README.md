@@ -1,12 +1,25 @@
 # Crimson Download Manager
 
-Version 1.2.3 - macOS only for now.
+A lightweight multi-connection Internet Download Manager (IDM) alternative for macOS.
 
-A lightweight multi-connection download manager for macOS with Chrome extension integration, resumable segmented downloads, and scheduled queues.
+**[Download v1.2.3 for macOS (.dmg)](https://github.com/arsch4n/Softwares/releases/tag/crimson-download-manager-v1.2.3)** (v1.2.3 is macOS only for now - MIT License)
+
+![Crimson Download Manager](./assets/screenshot.png)
+
+Crimson Download Manager combines a native macOS Swift shell (`WKWebView`) with a local Python multi-connection HTTP/HTTPS download engine. It supports segmented downloads with pause and resume, scheduled download queues, automatic filename and TLS certificate handling, and Chrome extension integration for capturing browser downloads directly.
+
+## Features
+
+- Multi-connection HTTP and HTTPS downloads with byte-range segmentation and pause/resume support
+- Native macOS app window (`crimson://` single-instance handoff) backed by a local Python engine
+- Chrome, Edge, Brave, Arc, and Firefox extension support for download capture and context menus
+- Forwarded browser cookies and headers for authenticated or signed CDN links
+- Bundled Mozilla CA certificates (`cacert.pem`) with system keychain trust fallback
+- Scheduled download queues, speed limits, pattern expansion (`[01-10]`), and dark/light theme support
 
 ## Install
 
-1. Download or open `Crimson-Download-Manager-1.2.3.dmg` from this folder or the repository Releases page.
+1. Download [Crimson-Download-Manager-1.2.3.dmg](https://github.com/arsch4n/Softwares/releases/tag/crimson-download-manager-v1.2.3) from the Releases page (or open `Crimson-Download-Manager-1.2.3.dmg` from this folder).
 2. Drag `Crimson Download Manager.app` onto the `Applications` folder.
 
 The app is ad-hoc signed rather than Apple-notarized, so on first launch you may need to right-click `Crimson Download Manager.app` and choose Open.
@@ -69,4 +82,3 @@ python3 tests/ui_test.py
 ## License
 
 Released under the [MIT License](LICENSE).
-
